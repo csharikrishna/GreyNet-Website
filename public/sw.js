@@ -3,7 +3,17 @@
 // purge all older caches when this changes.
 const CACHE_VERSION = "v4-2026-07-18";
 const CACHE_NAME = `graynet-edge-${CACHE_VERSION}`;
-const SHELL_URLS = ["/", "/lab", "/manifest.json", "/edgeWorker.js", "/ort.min.mjs"];
+const SHELL_URLS = [
+  "/",
+  "/lab",
+  "/manifest.json",
+  "/edgeWorker.js",
+  "/ort.min.mjs",
+  "/ort-wasm-simd-threaded.mjs",
+  "/ort-wasm-simd-threaded.wasm",
+  "/ort-wasm-simd-threaded.jsep.mjs",
+  "/ort-wasm-simd-threaded.jsep.wasm"
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
